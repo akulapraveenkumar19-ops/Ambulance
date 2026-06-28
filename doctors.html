@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet our experienced medical team of doctors, paramedics, and healthcare professionals providing 24/7 emergency care.">
+    <title>Our Medical Team - MediCare Ambulance Service</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23E53935' width='100' height='100' rx='20'/><path d='M50 20L70 45H55V80H45V45H30L50 20Z' fill='white'/></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="loader-overlay"><div class="loader"></div></div>
+
+    <!-- Header -->
+    <header class="header solid">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                    <span class="logo-text">MediCare</span>
+                </a>
+
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="fleet.html" class="nav-link">Fleet</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="tel:1800-123-4567" class="header-phone"><i class="fas fa-phone-alt"></i>1800-123-4567</a>
+                    <a href="booking.html" class="btn btn-primary btn-ripple">Book Ambulance</a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay"></div>
+    <nav class="mobile-menu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="fleet.html" class="mobile-nav-link">Fleet</a></li>
+            <li><a href="doctors.html" class="mobile-nav-link active">Doctors</a></li>
+            <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="booking.html" class="mobile-nav-link">Book Ambulance</a></li>
+        </ul>
+        <div class="mobile-menu-actions">
+            <a href="tel:1800-123-4567" class="btn btn-primary w-100"><i class="fas fa-phone-alt"></i>Emergency Call</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Our Medical Team</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Experienced and dedicated healthcare professionals</p>
+            <div class="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span class="breadcrumb-current">Doctors</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section doctors-section bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Meet Our Doctors</h2>
+                <p>Highly qualified medical professionals committed to excellence in patient care</p>
+            </div>
+
+            <div class="doctors-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="doctor-card" data-aos="fade-up">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. John Smith" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. John Smith</h3>
+                        <p class="doctor-specialty">Emergency Medicine</p>
+                        <p class="doctor-qualification">MBBS, MD, FACEP</p>
+                        <span class="doctor-experience">15+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452294/pexels-photo-5452294.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Sarah Johnson" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Sarah Johnson</h3>
+                        <p class="doctor-specialty">Critical Care</p>
+                        <p class="doctor-qualification">MBBS, MD, FCCM</p>
+                        <span class="doctor-experience">12+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452295/pexels-photo-5452295.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Michael Chen" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Michael Chen</h3>
+                        <p class="doctor-specialty">Cardiology</p>
+                        <p class="doctor-qualification">MBBS, DM Cardiology</p>
+                        <span class="doctor-experience">10+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452296/pexels-photo-5452296.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Emily Davis" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Emily Davis</h3>
+                        <p class="doctor-specialty">Pediatrics</p>
+                        <p class="doctor-qualification">MBBS, MD Pediatrics</p>
+                        <span class="doctor-experience">8+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452276/pexels-photo-5452276.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Robert Williams" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Robert Williams</h3>
+                        <p class="doctor-specialty">Neurology</p>
+                        <p class="doctor-qualification">MBBS, DM Neurology</p>
+                        <span class="doctor-experience">14+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452277/pexels-photo-5452277.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Jennifer Lopez" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Jennifer Lopez</h3>
+                        <p class="doctor-specialty">Trauma Surgery</p>
+                        <p class="doctor-qualification">MBBS, MS Surgery</p>
+                        <span class="doctor-experience">11+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452278/pexels-photo-5452278.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. David Kim" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. David Kim</h3>
+                        <p class="doctor-specialty">Anesthesiology</p>
+                        <p class="doctor-qualification">MBBS, MD Anesthesia</p>
+                        <span class="doctor-experience">9+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="doctor-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.pexels.com/photo-5452279/pexels-photo-5452279.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dr. Maria Garcia" class="doctor-img">
+                        <div class="doctor-socials">
+                            <a href="#" class="doctor-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="doctor-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-body">
+                        <h3 class="doctor-name">Dr. Maria Garcia</h3>
+                        <p class="doctor-specialty">Neonatology</p>
+                        <p class="doctor-qualification">MBBS, MD Neonatology</p>
+                        <span class="doctor-experience">7+ Years Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="zoom-in">
+                    <div class="stat-icon"><i class="fas fa-user-md"></i></div>
+                    <span class="stat-number counter" data-target="50">0</span>
+                    <span class="stat-label">Doctors</span>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fas fa-user-nurse"></i></div>
+                    <span class="stat-number counter" data-target="200">0</span>
+                    <span class="stat-label">Nurses</span>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fas fa-ambulance"></i></div>
+                    <span class="stat-number counter" data-target="250">0</span>
+                    <span class="stat-label">Paramedics</span>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                    <span class="stat-number counter" data-target="100">0</span>
+                    <span class="stat-label">% Certified</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Team Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Join Our Team</h2>
+                <p>We're always looking for talented healthcare professionals</p>
+            </div>
+
+            <div class="services-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card-icon-wrapper">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="service-card-title">Medical Officers</h3>
+                    <p class="service-card-text">Join our team of emergency physicians. Competitive salary and growth opportunities.</p>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Apply Now</a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-icon-wrapper">
+                        <i class="fas fa-user-nurse"></i>
+                    </div>
+                    <h3 class="service-card-title">Paramedics & Nurses</h3>
+                    <p class="service-card-text">Certified paramedics and ICU nurses wanted. Full training provided.</p>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Apply Now</a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-icon-wrapper">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="service-card-title">Ambulance Drivers</h3>
+                    <p class="service-card-text">Licensed ambulance drivers with emergency vehicle experience.</p>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                        <span>MediCare</span>
+                    </div>
+                    <p>24/7 emergency medical transportation.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link"><i class="fas fa-chevron-right"></i> Home</a>
+                        <a href="about.html" class="footer-link"><i class="fas fa-chevron-right"></i> About</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Services</a>
+                        <a href="contact.html" class="footer-link"><i class="fas fa-chevron-right"></i> Contact</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Emergency</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> ICU Ambulance</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Air Ambulance</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>1800-123-4567</span></div>
+                    <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>emergency@medicare.com</span></div>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <form class="footer-newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediCare Ambulance. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/18001234567" class="floating-btn floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:1800-123-4567" class="floating-btn floating-call"><i class="fas fa-phone-alt"></i></a>
+        <a href="#" class="floating-btn floating-back-top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+
+    <nav class="mobile-bottom-nav">
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item"><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li class="mobile-nav-item"><a href="services.html"><i class="fas fa-ambulance"></i><span>Services</span></a></li>
+            <li class="mobile-nav-item"><a href="booking.html"><i class="fas fa-calendar-alt"></i><span>Book</span></a></li>
+            <li class="mobile-nav-item"><a href="tel:1800-123-4567"><i class="fas fa-phone-alt"></i><span>Call</span></a></li>
+            <li class="mobile-nav-item"><a href="contact.html"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

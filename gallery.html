@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View our gallery of ambulances, medical facilities, events, and healthcare team.">
+    <title>Gallery - MediCare Ambulance Service</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23E53935' width='100' height='100' rx='20'/><path d='M50 20L70 45H55V80H45V45H30L50 20Z' fill='white'/></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="loader-overlay"><div class="loader"></div></div>
+
+    <!-- Header -->
+    <header class="header solid">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                    <span class="logo-text">MediCare</span>
+                </a>
+
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="fleet.html" class="nav-link">Fleet</a></li>
+                        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="tel:1800-123-4567" class="header-phone"><i class="fas fa-phone-alt"></i>1800-123-4567</a>
+                    <a href="booking.html" class="btn btn-primary btn-ripple">Book Ambulance</a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay"></div>
+    <nav class="mobile-menu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="fleet.html" class="mobile-nav-link">Fleet</a></li>
+            <li><a href="gallery.html" class="mobile-nav-link active">Gallery</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="booking.html" class="mobile-nav-link">Book Ambulance</a></li>
+        </ul>
+        <div class="mobile-menu-actions">
+            <a href="tel:1800-123-4567" class="btn btn-primary w-100"><i class="fas fa-phone-alt"></i>Emergency Call</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Gallery</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Browse our collection of moments and facilities</p>
+            <div class="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span class="breadcrumb-current">Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="gallery-filter" data-aos="fade-up">
+                <button class="gallery-filter-btn active" data-filter="all">All</button>
+                <button class="gallery-filter-btn" data-filter="ambulance">Ambulances</button>
+                <button class="gallery-filter-btn" data-filter="hospital">Hospital</button>
+                <button class="gallery-filter-btn" data-filter="doctors">Doctors</button>
+                <button class="gallery-filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" data-aos="fade-up">
+                <!-- Ambulances -->
+                <div class="gallery-item" data-category="ambulance">
+                    <img src="https://images.pexels.com/photo-1587745416640-7f8497d0611a?auto=compress&cs=tinysrgb&w=600" alt="Ambulance">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="ambulance">
+                    <img src="https://images.pexels.com/photo-1587280501638-01be53b7e0e4?auto=compress&cs=tinysrgb&w=600" alt="ICU Ambulance">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="ambulance">
+                    <img src="https://images.pexels.com/photo-1576091160550-2173dba999ef?auto=compress&cs=tinysrgb&w=600" alt="Emergency Vehicle">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="ambulance">
+                    <img src="https://images.pexels.com/photo-1629909648959-3a7a51ba3f73?auto=compress&cs=tinysrgb&w=600" alt="Response Vehicle">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+
+                <!-- Hospital -->
+                <div class="gallery-item" data-category="hospital">
+                    <img src="https://images.pexels.com/photo-263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hospital Building">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="hospital">
+                    <img src="https://images.pexels.com/photo-236698/pexels-photo-236698.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Medical Center">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="hospital">
+                    <img src="https://images.pexels.com/photo-2219172/pexels-photo-2219172.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Emergency Room">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="hospital">
+                    <img src="https://images.pexels.com/photo-263964/pexels-photo-263964.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ICU">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+
+                <!-- Doctors -->
+                <div class="gallery-item" data-category="doctors">
+                    <img src="https://images.pexels.com/photo-5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Doctor">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="doctors">
+                    <img src="https://images.pexels.com/photo-5452294/pexels-photo-5452294.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Medical Team">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="doctors">
+                    <img src="https://images.pexels.com/photo-5452295/pexels-photo-5452295.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Specialist">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="doctors">
+                    <img src="https://images.pexels.com/photo-5452296/pexels-photo-5452296.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Healthcare Team">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+
+                <!-- Events -->
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.pexels.com/photo-1576091160399-20225f5dbf22?auto=compress&cs=tinysrgb&w=600" alt="Medical Camp">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.pexels.com/photo-1576091150550-2173dba999ef?auto=compress&cs=tinysrgb&w=600" alt="Training Session">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.pexels.com/photo-1576267423048-06f6f474e7a8?auto=compress&cs=tinysrgb&w=600" alt="Health Awareness">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.pexels.com/photo-3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Community Event">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+        <img src="" alt="Gallery Image" class="lightbox-img">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                        <span>MediCare</span>
+                    </div>
+                    <p>24/7 emergency medical transportation.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link"><i class="fas fa-chevron-right"></i> Home</a>
+                        <a href="about.html" class="footer-link"><i class="fas fa-chevron-right"></i> About</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Services</a>
+                        <a href="contact.html" class="footer-link"><i class="fas fa-chevron-right"></i> Contact</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Emergency</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> ICU Ambulance</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Air Ambulance</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>1800-123-4567</span></div>
+                    <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>emergency@medicare.com</span></div>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <form class="footer-newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediCare Ambulance. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/18001234567" class="floating-btn floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:1800-123-4567" class="floating-btn floating-call"><i class="fas fa-phone-alt"></i></a>
+        <a href="#" class="floating-btn floating-back-top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+
+    <nav class="mobile-bottom-nav">
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item"><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li class="mobile-nav-item"><a href="services.html"><i class="fas fa-ambulance"></i><span>Services</span></a></li>
+            <li class="mobile-nav-item"><a href="booking.html"><i class="fas fa-calendar-alt"></i><span>Book</span></a></li>
+            <li class="mobile-nav-item"><a href="tel:1800-123-4567"><i class="fas fa-phone-alt"></i><span>Call</span></a></li>
+            <li class="mobile-nav-item"><a href="contact.html"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

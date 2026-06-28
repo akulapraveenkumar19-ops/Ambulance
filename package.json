@@ -1,0 +1,23 @@
+{
+  "name": "medicare-ambulance-service",
+  "version": "1.0.0",
+  "description": "Premium Ambulance Service Website - 24/7 Emergency Medical Transportation",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "ambulance",
+    "emergency",
+    "medical",
+    "healthcare",
+    "transportation"
+  ],
+  "author": "MediCare",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}

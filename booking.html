@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an ambulance online - Emergency, ICU, Cardiac, Neonatal ambulance booking. 24/7 service with instant confirmation.">
+    <title>Book Ambulance - MediCare Ambulance Service</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23E53935' width='100' height='100' rx='20'/><path d='M50 20L70 45H55V80H45V45H30L50 20Z' fill='white'/></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="loader-overlay"><div class="loader"></div></div>
+
+    <!-- Header -->
+    <header class="header solid">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                    <span class="logo-text">MediCare</span>
+                </a>
+
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="fleet.html" class="nav-link">Fleet</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="tel:1800-123-4567" class="header-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        1800-123-4567
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay"></div>
+    <nav class="mobile-menu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="fleet.html" class="mobile-nav-link">Fleet</a></li>
+            <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="booking.html" class="mobile-nav-link active">Book Ambulance</a></li>
+        </ul>
+        <div class="mobile-menu-actions">
+            <a href="tel:1800-123-4567" class="btn btn-primary w-100"><i class="fas fa-phone-alt"></i>Emergency Call</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Book Ambulance</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Fill the form below to book an ambulance</p>
+            <div class="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span class="breadcrumb-current">Booking</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking-section">
+        <div class="container">
+            <div class="booking-form-wrapper">
+                <div class="booking-info" data-aos="fade-right">
+                    <h2>Book an Ambulance</h2>
+                    <p>Fill out the form to book an ambulance or call our emergency number for immediate assistance. Our team is available 24/7 to respond to your medical transportation needs.</p>
+
+                    <div class="booking-contact-item">
+                        <div class="booking-contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="booking-contact-text">
+                            <h5>Emergency Number</h5>
+                            <p>1800-123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="booking-contact-item">
+                        <div class="booking-contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="booking-contact-text">
+                            <h5>Email Us</h5>
+                            <p>emergency@medicare.com</p>
+                        </div>
+                    </div>
+
+                    <div class="booking-contact-item">
+                        <div class="booking-contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="booking-contact-text">
+                            <h5>Working Hours</h5>
+                            <p>24 Hours - 7 Days a Week</p>
+                        </div>
+                    </div>
+
+                    <div class="booking-contact-item">
+                        <div class="booking-contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="booking-contact-text">
+                            <h5>WhatsApp</h5>
+                            <p>+1 800 123 4567</p>
+                        </div>
+                    </div>
+
+                    <!-- Emergency Alert -->
+                    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 12px; margin-top: 2rem; border-left: 4px solid #FFD700;">
+                        <h4 style="color: #FFD700; margin-bottom: 0.5rem;">
+                            <i class="fas fa-exclamation-triangle"></i> For Emergencies
+                        </h4>
+                        <p style="margin: 0; opacity: 0.9;">
+                            If this is a life-threatening emergency, please call <strong>1800-123-4567</strong> immediately for fastest response.
+                        </p>
+                    </div>
+                </div>
+
+                <form class="booking-form" id="bookingForm" data-aos="fade-left">
+                    <h3>Ambulance Booking Form</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter patient's full name" required>
+                            <span class="form-error">Please enter a name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter contact number" required>
+                            <span class="form-error">Please enter a valid phone number</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter email (optional)">
+                            <span class="form-error">Please enter a valid email</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patientAge">Patient Age</label>
+                            <input type="number" id="patientAge" name="patientAge" placeholder="Patient's age" min="0" max="120">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickup">Pickup Location *</label>
+                            <input type="text" id="pickup" name="pickup" placeholder="Enter complete pickup address" required>
+                            <span class="form-error">Please enter pickup location</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Destination *</label>
+                            <input type="text" id="destination" name="destination" placeholder="Enter hospital or destination" required>
+                            <span class="form-error">Please enter destination</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" name="date" required>
+                            <span class="form-error">Please select a date</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Time *</label>
+                            <input type="time" id="time" name="time" required>
+                            <span class="form-error">Please select a time</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="ambulanceType">Ambulance Type *</label>
+                            <select id="ambulanceType" name="ambulanceType" required>
+                                <option value="">Select ambulance type</option>
+                                <option value="emergency">Emergency Ambulance - $150/trip</option>
+                                <option value="icu">ICU Ambulance - $300/trip</option>
+                                <option value="cardiac">Cardiac Ambulance - $250/trip</option>
+                                <option value="neonatal">Neonatal Ambulance - $350/trip</option>
+                                <option value="oxygen">Oxygen Ambulance - $120/trip</option>
+                                <option value="basic">Basic Life Support - $100/trip</option>
+                                <option value="wheelchair">Wheelchair Transport - $80/trip</option>
+                            </select>
+                            <span class="form-error">Please select ambulance type</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyLevel">Emergency Level *</label>
+                            <select id="emergencyLevel" name="emergencyLevel" required>
+                                <option value="">Select emergency level</option>
+                                <option value="critical">Critical - Life Threatening</option>
+                                <option value="urgent">Urgent - Medical Emergency</option>
+                                <option value="scheduled">Scheduled - Pre-booked Transfer</option>
+                                <option value="non-emergency">Non-Emergency Transport</option>
+                            </select>
+                            <span class="form-error">Please select emergency level</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Patient condition, special requirements, medical history, etc."></textarea>
+                    </div>
+
+                    <div class="form-group" style="display: flex; align-items: flex-start; gap: 0.5rem;">
+                        <input type="checkbox" id="terms" name="terms" required style="width: auto; margin-top: 0.25rem;">
+                        <label for="terms" style="margin: 0; font-weight: 400; cursor: pointer;">
+                            I agree to the <a href="#" style="color: var(--primary);">Terms & Conditions</a> and <a href="#" style="color: var(--primary);">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg w-100 btn-ripple booking-submit">
+                        <i class="fas fa-ambulance"></i>
+                        Book Ambulance Now
+                    </button>
+
+                    <p style="text-align: center; color: var(--gray); margin-top: 1rem; font-size: 0.875rem;">
+                        <i class="fas fa-lock"></i> Your information is secure and confidential
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Pricing</h2>
+                <p>Transparent pricing with no hidden charges</p>
+            </div>
+
+            <div class="services-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="card" data-aos="fade-up">
+                    <div class="card-body text-center">
+                        <div class="card-icon" style="margin: 0 auto 1rem;">
+                            <i class="fas fa-first-aid"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.5rem;">Basic Life Support</h4>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem;">$100</p>
+                        <p style="color: var(--gray); font-size: 0.875rem;">per trip</p>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-body text-center">
+                        <div class="card-icon" style="margin: 0 auto 1rem;">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.5rem;">Emergency ALS</h4>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem;">$150</p>
+                        <p style="color: var(--gray); font-size: 0.875rem;">per trip</p>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-body text-center">
+                        <div class="card-icon" style="margin: 0 auto 1rem;">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.5rem;">ICU Ambulance</h4>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem;">$300</p>
+                        <p style="color: var(--gray); font-size: 0.875rem;">per trip</p>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-body text-center">
+                        <div class="card-icon" style="margin: 0 auto 1rem;">
+                            <i class="fas fa-helicopter"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.5rem;">Air Ambulance</h4>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem;">Custom</p>
+                        <p style="color: var(--gray); font-size: 0.875rem;">contact for quote</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; color: var(--gray); margin-top: 2rem;" data-aos="fade-up">
+                <i class="fas fa-info-circle"></i> Pricing varies based on distance and medical requirements. Contact us for a detailed quote.
+            </p>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>How It Works</h2>
+                <p>Simple and quick ambulance booking process</p>
+            </div>
+
+            <div class="services-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="text-center" data-aos="fade-up">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; font-weight: 700;">1</div>
+                    <h4>Fill the Form</h4>
+                    <p style="color: var(--gray);">Complete the booking form with patient details</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; font-weight: 700;">2</div>
+                    <h4>Confirmation</h4>
+                    <p style="color: var(--gray);">Receive booking confirmation via phone/SMS</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; font-weight: 700;">3</div>
+                    <h4>Dispatch</h4>
+                    <p style="color: var(--gray);">Nearest ambulance dispatched to your location</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; font-weight: 700;">4</div>
+                    <h4>Transport</h4>
+                    <p style="color: var(--gray);">Safe transport to your destination hospital</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'><rect fill='%23E53935' width='50' height='50' rx='10'/><path d='M25 8L35 25H28V42H22V25H15L25 8Z' fill='white'/><circle cx='25' cy='32' r='5' fill='white'/></svg>" alt="Logo">
+                        <span>MediCare</span>
+                    </div>
+                    <p>24/7 emergency medical transportation.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link"><i class="fas fa-chevron-right"></i> Home</a>
+                        <a href="about.html" class="footer-link"><i class="fas fa-chevron-right"></i> About</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Services</a>
+                        <a href="contact.html" class="footer-link"><i class="fas fa-chevron-right"></i> Contact</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Emergency</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> ICU Ambulance</a>
+                        <a href="services.html" class="footer-link"><i class="fas fa-chevron-right"></i> Air Ambulance</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>1800-123-4567</span></div>
+                    <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>emergency@medicare.com</span></div>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <form class="footer-newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediCare Ambulance. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/18001234567" class="floating-btn floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:1800-123-4567" class="floating-btn floating-call"><i class="fas fa-phone-alt"></i></a>
+        <a href="#" class="floating-btn floating-back-top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav">
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item"><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li class="mobile-nav-item"><a href="services.html"><i class="fas fa-ambulance"></i><span>Services</span></a></li>
+            <li class="mobile-nav-item"><a href="booking.html" class="active"><i class="fas fa-calendar-alt"></i><span>Book</span></a></li>
+            <li class="mobile-nav-item"><a href="tel:1800-123-4567"><i class="fas fa-phone-alt"></i><span>Call</span></a></li>
+            <li class="mobile-nav-item"><a href="contact.html"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Success Popup -->
+    <div class="popup-overlay">
+        <div class="popup-content">
+            <div class="popup-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3>Booking Request Sent!</h3>
+            <p>Thank you for your booking request. We will contact you within 10 minutes to confirm your ambulance booking.</p>
+            <button class="popup-close">Close</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
